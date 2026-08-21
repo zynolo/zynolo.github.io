@@ -27,6 +27,7 @@ I have published a robust portfolio of papers, including ten as first author, in
 I maintain a close collaboration with the startup [MemOS](https://memos.openmem.net/cn/). More details can be found in my Chinese [CV](Resume__Chinese_.pdf).
 
 # 🔥 News
+- *2026.08*: &nbsp;🎉🎉 One paper is accepted by EMNLP 2026(Findings).
 - *2026.07*: &nbsp;🎉🎉 One paper is accepted by IOT-J.
 - *2026.05*: &nbsp;🎉🎉 One paper is accepted by TSG.
 - *2026.01*: &nbsp;🎉🎉 One paper is accepted by TNNLS.
@@ -39,6 +40,7 @@ I maintain a close collaboration with the startup [MemOS](https://memos.openmem.
 - *2025.02*: &nbsp;🙌🙌 I recevided The Hong Kong Polytechnic University Postdoctoral Matching Fund.
 
 # 📝 Publications 
+- Bo Tang, **Yang Zhang**(Corresponding), Guomian Zhuang, Wenqiang Wei, et al. From Memory to Skills: Evidence-Grounded Governance for Long-Horizon LLM Agents [C]. **EMNLP (Findings), 2026**.
 
 - **Yang Zhang**, Chongyu Wang, Lindong Xie, Yunjian Xu, et al. Integrating Large Language Models and Reinforcement Learning for Efficient Home Energy Management [J]. **IEEE Internet of Things Journal, 2026**.
 
