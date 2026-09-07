@@ -22,11 +22,12 @@ I am now a Postdoctoral Fellow at Hong Kong Polytechnic University, under the su
 
 I am deeply interested in modern AI, particularly **reinforcement learning** and **large language models**, and hope to use them to tackle the challenging control and optimization problems in power dispatch at the nexus of smart grids and intelligent transportation systems.
 
-I have published a robust portfolio of papers, including ten as first author, in top international AI conferences such as NeurIPS, ICML, KDD, IJCAI, AAAI, and EMNLP, as well as in leading journals including IEEE Transactions and Applied Energy. I have served as a reviewer for NeurIPS, ICLR, AAAI, IJCAI, SIGIR, EMNLP, and various IEEE Transactions journals. Moreover, I am the first inventor on two granted patents.
+I have published a robust portfolio of papers, including more than ten as first author or corresponding author, in top international AI conferences such as NeurIPS, ICML, KDD, IJCAI, AAAI, and EMNLP, as well as in leading journals including IEEE Transactions and Applied Energy. I have served as a reviewer for NeurIPS, ICLR, AAAI, IJCAI, SIGIR, EMNLP, and various IEEE Transactions journals. Moreover, I am the first inventor on two granted patents.
 
 I maintain a close collaboration with the startup [MemOS](https://memos.openmem.net/cn/). More details can be found in my Chinese [CV](Resume__Chinese_.pdf).
 
 # 🔥 News
+- *2026.09*: &nbsp;🎉🎉 One paper is accepted by TTE.
 - *2026.08*: &nbsp;🎉🎉 One paper is accepted by EMNLP 2026(Findings).
 - *2026.07*: &nbsp;🎉🎉 One paper is accepted by IOT-J.
 - *2026.05*: &nbsp;🎉🎉 One paper is accepted by TSG.
@@ -40,6 +41,8 @@ I maintain a close collaboration with the startup [MemOS](https://memos.openmem.
 - *2025.02*: &nbsp;🙌🙌 I recevided The Hong Kong Polytechnic University Postdoctoral Matching Fund.
 
 # 📝 Publications 
+- **Yang Zhang**, Lindong Xie, Di Chen, et al. SE-MARL: Stackelberg-Equilibrium-Based Multi-Agent Reinforcement Learning with Exact-Tabular Convergence Analysis for EV Charging Pricing and Scheduling [J]. **IEEE Transactions on Transportation Electrification, 2026**.
+- 
 - Bo Tang, **Yang Zhang**(Corresponding), Guomian Zhuang, Wenqiang Wei, et al. From Memory to Skills: Evidence-Grounded Governance for Long-Horizon LLM Agents [C]. **EMNLP (Findings), 2026**.
 
 - **Yang Zhang**, Chongyu Wang, Lindong Xie, Yunjian Xu, et al. Integrating Large Language Models and Reinforcement Learning for Efficient Home Energy Management [J]. **IEEE Internet of Things Journal, 2026**.
