@@ -42,7 +42,7 @@ I maintain a close collaboration with the startup [MemOS](https://memos.openmem.
 
 # 📝 Publications 
 - **Yang Zhang**, Lindong Xie, Di Chen, et al. SE-MARL: Stackelberg-Equilibrium-Based Multi-Agent Reinforcement Learning with Exact-Tabular Convergence Analysis for EV Charging Pricing and Scheduling [J]. **IEEE Transactions on Transportation Electrification, 2026**.
-- 
+
 - Bo Tang, **Yang Zhang**(Corresponding), Guomian Zhuang, Wenqiang Wei, et al. From Memory to Skills: Evidence-Grounded Governance for Long-Horizon LLM Agents [C]. **EMNLP (Findings), 2026**.
 
 - **Yang Zhang**, Chongyu Wang, Lindong Xie, Yunjian Xu, et al. Integrating Large Language Models and Reinforcement Learning for Efficient Home Energy Management [J]. **IEEE Internet of Things Journal, 2026**.
