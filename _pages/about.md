@@ -27,6 +27,7 @@ I have published a robust portfolio of papers, including more than ten as first 
 I maintain a close collaboration with the startup [MemOS](https://memos.openmem.net/cn/). More details can be found in my Chinese [CV](Resume__Chinese_.pdf).
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 One paper is accepted by TITS.
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by TTE.
 - *2026.08*: &nbsp;🎉🎉 One paper is accepted by EMNLP 2026(Findings).
@@ -42,6 +43,7 @@ I maintain a close collaboration with the startup [MemOS](https://memos.openmem.
 - *2025.02*: &nbsp;🙌🙌 I recevided The Hong Kong Polytechnic University Postdoctoral Matching Fund.
 
 # 📝 Publications 
+
 - Lindong Xie, **Yang Zhang**, Beiyu Song, Zeren Xing, et al. Discovering Programmatic Policies from Reinforcement Learning-Based Traffic Signal Controllers [C]. **NeurIPS, 2026**.
 
 - **Yang Zhang**, Lindong Xie, Di Chen, et al. SE-MARL: Stackelberg-Equilibrium-Based Multi-Agent Reinforcement Learning with Exact-Tabular Convergence Analysis for EV Charging Pricing and Scheduling [J]. **IEEE Transactions on Transportation Electrification, 2026**.
